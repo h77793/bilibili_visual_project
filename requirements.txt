@@ -1,0 +1,12 @@
+pandas
+numpy
+requests
+beautifulsoup4
+snownlp
+jieba
+wordcloud
+matplotlib
+plotly
+streamlit
+scikit-learn
+joblib
